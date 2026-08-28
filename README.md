@@ -1,2 +1,2 @@
 # landing-page
-A small HTML &amp; CSS project from the TOP course.
+A small HTML and CSS project from the TOP course.
