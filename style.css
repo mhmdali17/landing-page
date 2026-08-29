@@ -57,13 +57,20 @@ a {
 
 /* Third Section */
 .third-section {
+    display: flex;
     justify-content: center;
+    align-items: center;
     flex: 1;
 }
 
-.quote-sayer {
+.quote-card {
     display: flex;
-    justify-content: flex-end;
+    flex-direction: column;
+    flex-basis: 50%;
+}
+
+.quoter {
+    align-self: flex-end;
 }
 
 /* Fourth Section */
