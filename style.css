@@ -80,3 +80,11 @@ a {
     justify-content: space-around;
     padding: 24px 48px;
 }
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0px;
+}
