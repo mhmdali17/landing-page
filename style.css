@@ -55,3 +55,28 @@ a {
     gap: 24px;
 }
 
+/* Third Section */
+.third-section {
+    justify-content: center;
+    flex: 1;
+}
+
+.quote-sayer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Fourth Section */
+.fourth-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign-up-card {
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    padding: 24px 48px;
+}
