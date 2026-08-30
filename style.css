@@ -75,9 +75,10 @@ img {
 
 /* Second Section */
 .second-section {
+    padding: 96px 48px;
     align-items: center;
     justify-content: center;
-    gap: 16px;
+    gap: 24px;
 }
 
 .section-title {
