@@ -132,7 +132,7 @@ img {
     flex: 1;
     display: flex;
     justify-content: space-around;
-    padding: 24px 0px;
+    padding: 24px 16px;
     background-color: #3882F6;
 }
 
@@ -147,7 +147,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 12px 0px;
+    padding: 24px 0px;
     background-color: #1F2937;
     color: #F9FAF8;
 }
