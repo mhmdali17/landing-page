@@ -3,7 +3,7 @@ body {
     flex-direction: column;
     margin: 0;
     min-height: 100vh;   /* at least as tall as the viewport */
-/* font-family: ; */
+    font-family: Roboto, Arial, Helvetica, sans-serif; 
 }
 .vertical {
     display: flex;
@@ -30,7 +30,20 @@ a {
 }
 
 button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #3882F6;
+    color: #F9FAF8;
+    width: 96px;
+    height: 36px;
+    padding: 8px 24px;
+    border-radius: 10px;
+    border: 1px solid #3882F6;
+}
+
+.white-border {
+    border: 2px solid #F9FAF8;
 }
 
 /* First Section */
@@ -134,6 +147,7 @@ img {
     justify-content: space-around;
     padding: 24px 16px;
     background-color: #3882F6;
+    border-radius: 10px;
 }
 
 .call-text {
