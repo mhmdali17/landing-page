@@ -97,13 +97,14 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #E5E7EB;
+    padding: 96px 48px;
 }
 
 .quote-card {
     display: flex;
     flex-direction: column;
     flex-basis: 50%;
-    background-color: #E5E7EB;
 }
 
 .quote {
