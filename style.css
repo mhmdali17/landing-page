@@ -1,7 +1,9 @@
+/* making the page longer: remove flex:1 from body's items (sections) */
 body {
     display: flex;
     flex-direction: column;
     margin: 0;
+    min-height: 100vh;   /* at least as tall as the viewport */
 /* font-family: ; */
 }
 .vertical {
@@ -33,7 +35,6 @@ button {
 
 /* First Section */
 .first-section {
-    flex: 1;
     justify-content: space-around;
     background-color: #1F2937;
 }
@@ -69,7 +70,6 @@ button {
     align-items: center;
     justify-content: center;
     gap: 16px;
-    flex: 1;
 }
 
 .section-title {
@@ -88,7 +88,6 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex: 1;
 }
 
 .quote-card {
@@ -113,7 +112,6 @@ button {
 
 /* Fourth Section */
 .fourth-section {
-    flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
