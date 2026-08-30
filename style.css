@@ -125,14 +125,21 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 64px 240px;
 }
 
 .sign-up-card {
     flex: 1;
     display: flex;
     justify-content: space-around;
-    padding: 24px 48px;
+    padding: 24px 0px;
     background-color: #3882F6;
+}
+
+.call-text {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: bold;
 }
 
 /* Footer */
